@@ -42,10 +42,4 @@
 2. Add live demos for web projects via GitHub Pages or Vercel.  
 3. Add one-line tech tags to each repo README.  
 4. Add project badges (build, demo, license).  
-5. Keep the Profile README concise and pin the 4 most important repos.  
-
----
-
-## Notes
-This README was generated from the public information on your GitHub profile and pinned repositories.  
-You can later expand each project entry with one-paragraph summaries and direct repo links, and add banner art or GIF placeholders for demos.
+5. Keep the Profile README concise and pin the 4 most important repos.
