@@ -1,45 +1,113 @@
 <h1 align="center">Hi 👋, I'm Krishna</h1>
-<p align="center">B.Tech student · Building web & mobile apps · Open to internships</p>
 
 <p align="center">
-  <a href="https://github.com/Krishna31m"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Krishna31m?label=Follow&style=social"></a>
-  <a href="mailto:krishnajms038@gmail.com"><img alt="email" src="https://img.shields.io/badge/Email-krishnajms038%40gmail.com-green"></a>
+Android Developer | Kotlin | Firebase | REST API Integration
 </p>
 
-## About
-- B.Tech student at Lovely Professional University.  
-- Building **CipherStudio**, a browser-based React IDE.  
-- Open to internships in frontend and full-stack development.  
+<p align="center">
+Passionate about building scalable, user-friendly Android applications that solve real-world problems.
+</p>
 
-## Skills & Tech
-- **Languages:** Java, C++, JavaScript, Python, Kotlin, Android Development
-- **Frontend:** React, Tailwind CSS, HTML, CSS.  
-- **Backend / DB:** Node.js, Express.js, MongoDB, Firebase (learning).  
+<p align="center">
+  <a href="https://github.com/Krishna31m">
+    <img alt="GitHub followers" src="https://img.shields.io/github/followers/Krishna31m?label=Follow&style=social">
+  </a>
+  <a href="mailto:krishnajms038@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-krishnajms038%40gmail.com-green">
+  </a>
+</p>
 
-## Featured Projects
-- **CipherStudio** — Browser React IDE. Live preview and persistence (in development).  
-- **FullStack-Web-Dev** — Course projects and practice material for full-stack development.  
-- **Python-FullStack** — End-to-end Python full-stack project (frontend, backend, DB).  
-- **LMS** — Learning Management System (Python).  
-- **EventAPP** — Android event app (Kotlin) with booking/payment features.  
-- **SudokuSolver** — DSA project from GeeksforGeeks course.  
-- **Resume** — Personal resume site built with HTML/CSS/JS.  
+## 🚀 About Me
 
-## How to explore
-1. Open my repos list on GitHub and click any project to view source and demos.  
-2. Projects with web UI usually include instructions in their `README.md`.  
-3. For Android projects check the `app` or `src` folders for build instructions.
+* 🎓 B.Tech Computer Science & Engineering student at Lovely Professional University.
+* 📱 Android Developer focused on Kotlin, XML, Firebase, and modern Android architecture.
+* 🔥 Experienced in building real-world mobile applications with authentication, cloud integration, and REST APIs.
+* 🌱 Currently improving skills in Android Jetpack, Clean Architecture, and scalable mobile application development.
+* 💼 Open to Android Development internships, freelance projects, and entry-level opportunities.
 
-## Contact
-- Email: krishnajms038@gmail.com.  
-- Instagram: [@me_ikrishna](https://instagram.com/me_ikrishna).  
-- YouTube: [@tourwithkrishna](https://www.youtube.com).  
+## 🛠️ Technical Skills
+
+### Languages
+
+* Kotlin
+* Java
+* SQL
+* Python
+
+### Android Development
+
+* Android SDK
+* Kotlin
+* XML
+* MVVM Architecture
+* RecyclerView
+* Material Design
+* REST API Integration
+* JSON Parsing
+
+### Backend & Cloud
+
+* Firebase Authentication
+* Cloud Firestore
+* Django REST Framework
+* SQLite
+* MySQL
+* PostgreSQL
+
+### Tools
+
+* Android Studio
+* Git
+* GitHub
+* Postman
+* Firebase Console
+
+## 📱 Featured Projects
+
+### Varuna
+
+Health monitoring Android application developed as a capstone project inspired by a Smart India Hackathon problem statement.
+
+**Tech Stack:** Kotlin, XML, Firebase, REST APIs
+
+### DailyTask
+
+Task management Android application designed to help users organize and track daily activities efficiently.
+
+**Tech Stack:** Kotlin, XML, SQLite, Android SDK
+
+### Women Safety App
+
+Safety-focused Android application featuring emergency assistance, location tracking, and SOS functionality.
+
+**Tech Stack:** Kotlin, XML, Firebase, Google Location Services
+
+### FileRead
+
+Android utility application for reading and managing files with a clean and user-friendly interface.
+
+**Tech Stack:** Kotlin, XML, Android SDK
+
+### Healthcare Backend API
+
+Backend system for healthcare management built using Django REST Framework.
+
+**Tech Stack:** Django, DRF, PostgreSQL, REST APIs
+
+## 📈 Current Focus
+
+* Android Application Development
+* Firebase Integration
+* Clean Architecture & MVVM
+* REST API Development
+* Play Store Ready Applications
+
+## 📫 Contact
+
+* 📧 Email: [krishnajms038@gmail.com](mailto:krishnajms038@gmail.com)
+* 💻 GitHub: https://github.com/Krishna31m
+* 📷 Instagram: @me_ikrishna
 
 ---
 
-## Quick actions to improve this profile
-1. Add short demos or GIFs to the top of each repo README.  
-2. Add live demos for web projects via GitHub Pages or Vercel.  
-3. Add one-line tech tags to each repo README.  
-4. Add project badges (build, demo, license).  
-5. Keep the Profile README concise and pin the 4 most important repos.
+⭐ Building Android applications that deliver practical solutions and great user experiences.
