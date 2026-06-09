@@ -1,113 +1,102 @@
 <h1 align="center">Hi 👋, I'm Krishna</h1>
 
-<p align="center">
-Android Developer | Kotlin | Firebase | REST API Integration
-</p>
+<h3 align="center">Android Developer | Kotlin | Firebase | REST APIs</h3>
 
 <p align="center">
-Passionate about building scalable, user-friendly Android applications that solve real-world problems.
+Building modern Android applications with clean architecture, scalable backend integration, and great user experiences.
 </p>
 
-<p align="center">
-  <a href="https://github.com/Krishna31m">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/Krishna31m?label=Follow&style=social">
-  </a>
-  <a href="mailto:krishnajms038@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-krishnajms038%40gmail.com-green">
-  </a>
-</p>
+---
 
 ## 🚀 About Me
 
-* 🎓 B.Tech Computer Science & Engineering student at Lovely Professional University.
-* 📱 Android Developer focused on Kotlin, XML, Firebase, and modern Android architecture.
-* 🔥 Experienced in building real-world mobile applications with authentication, cloud integration, and REST APIs.
-* 🌱 Currently improving skills in Android Jetpack, Clean Architecture, and scalable mobile application development.
-* 💼 Open to Android Development internships, freelance projects, and entry-level opportunities.
+* 🎓 B.Tech Computer Science & Engineering student at Lovely Professional University
+* 📱 Android Developer specializing in Kotlin and modern Android development
+* 🔥 Experienced with Firebase, REST APIs, SQLite, and Android SDK
+* 🏗️ Building production-ready Android applications using MVVM architecture
+* 🌱 Currently learning Jetpack components, Clean Architecture, and advanced Android development
+* 💼 Open to Android Development Internships and Freelance Opportunities
 
-## 🛠️ Technical Skills
+---
 
-### Languages
+## 🛠️ Tech Stack
 
-* Kotlin
-* Java
-* SQL
-* Python
+### Mobile Development
 
-### Android Development
-
-* Android SDK
-* Kotlin
-* XML
-* MVVM Architecture
-* RecyclerView
-* Material Design
-* REST API Integration
-* JSON Parsing
+![Kotlin](https://img.shields.io/badge/Kotlin-Android-blue)
+![Java](https://img.shields.io/badge/Java-Android-orange)
+![Android](https://img.shields.io/badge/Android-SDK-green)
+![XML](https://img.shields.io/badge/XML-UI-red)
 
 ### Backend & Cloud
 
-* Firebase Authentication
-* Cloud Firestore
-* Django REST Framework
-* SQLite
-* MySQL
-* PostgreSQL
+![Firebase](https://img.shields.io/badge/Firebase-Cloud-yellow)
+![REST API](https://img.shields.io/badge/REST-API-blue)
+![Django](https://img.shields.io/badge/Django-Backend-darkgreen)
+
+### Database
+
+![SQLite](https://img.shields.io/badge/SQLite-Database-blue)
+![MySQL](https://img.shields.io/badge/MySQL-Database-orange)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue)
 
 ### Tools
 
-* Android Studio
-* Git
-* GitHub
-* Postman
-* Firebase Console
+![Android Studio](https://img.shields.io/badge/Android-Studio-green)
+![Git](https://img.shields.io/badge/Git-VersionControl-red)
+![Postman](https://img.shields.io/badge/Postman-API-orange)
 
-## 📱 Featured Projects
+---
 
-### Varuna
+## 📱 Featured Android Projects
 
-Health monitoring Android application developed as a capstone project inspired by a Smart India Hackathon problem statement.
+### 🔹 Varuna
 
-**Tech Stack:** Kotlin, XML, Firebase, REST APIs
+Health monitoring Android application developed from a Smart India Hackathon-inspired problem statement.
 
-### DailyTask
+**Tech:** Kotlin • XML • Firebase • REST APIs
 
-Task management Android application designed to help users organize and track daily activities efficiently.
+### 🔹 DailyTask
 
-**Tech Stack:** Kotlin, XML, SQLite, Android SDK
+Task management application designed to improve productivity and daily organization.
 
-### Women Safety App
+**Tech:** Kotlin • XML • SQLite • MVVM
 
-Safety-focused Android application featuring emergency assistance, location tracking, and SOS functionality.
+### 🔹 Women Safety App
 
-**Tech Stack:** Kotlin, XML, Firebase, Google Location Services
+Emergency assistance application with SOS functionality and location-based safety features.
 
-### FileRead
+**Tech:** Kotlin • Firebase • Location Services
 
-Android utility application for reading and managing files with a clean and user-friendly interface.
+### 🔹 FileRead
 
-**Tech Stack:** Kotlin, XML, Android SDK
+Android utility application for reading and managing files efficiently.
 
-### Healthcare Backend API
+**Tech:** Kotlin • Android SDK • XML
 
-Backend system for healthcare management built using Django REST Framework.
+---
 
-**Tech Stack:** Django, DRF, PostgreSQL, REST APIs
+## 📊 What I Work With
 
-## 📈 Current Focus
-
-* Android Application Development
+* Android App Development
 * Firebase Integration
-* Clean Architecture & MVVM
-* REST API Development
+* REST API Integration
+* MVVM Architecture
+* SQLite & Room Database
+* Authentication Systems
+* Material Design UI
 * Play Store Ready Applications
 
-## 📫 Contact
+---
+
+## 📫 Connect With Me
 
 * 📧 Email: [krishnajms038@gmail.com](mailto:krishnajms038@gmail.com)
-* 💻 GitHub: https://github.com/Krishna31m
+* 💻 GitHub: github.com/Krishna31m
 * 📷 Instagram: @me_ikrishna
 
 ---
 
-⭐ Building Android applications that deliver practical solutions and great user experiences.
+<p align="center">
+⭐ Building Android applications that solve real-world problems.
+</p>
